@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation 1</title>
+    <style>
+        .box3{
+            /* animation: bouncing 0.5s ease 0s infinite alternate both; */
+            animation-name: bouncing;
+            background-color: blue;
+            color:white;
+            height: 100px;
+            width: 300px;
+            border-radius: 100%;
+            font-size: 2.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 200px;
+        }
+
+
+@keyframes bouncing {
+
+    from {
+        transform: translateX(100px);
+        background-color: yellow;
+        bottom: 0px;
+
+    }
+
+    to {
+        background-color: aqua;
+        transform: translateY(100px);
+         bottom: 0px;
+
+    }
+}
+    </style>
+</head>
+<body>
+     <div class="box3"> 
+        <a>LOADING</a>
+    </div>
+</body>
+</html>
